@@ -1,0 +1,8 @@
+<h2 style="color: #d9534f;">New Login Detected</h2>
+<p>Hi {{user.name}}, we detected a login from a new device.</p>
+<table style="width: 100%; border-collapse: collapse;">
+    <tr><td><strong>Device:</strong></td><td>{{action.device}}</td></tr>
+    <tr><td><strong>Location:</strong></td><td>{{action.location}}</td></tr>
+    <tr><td><strong>IP Address:</strong></td><td>{{action.ip}}</td></tr>
+</table>
+<p style="margin-top: 20px;">If this wasn't you, click <a href="{{action.url}}/secure">here</a> to lock your account.</p>

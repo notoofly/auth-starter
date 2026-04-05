@@ -1,0 +1,44 @@
+version: "1.0"
+
+defaults:
+  status: active
+  defaultRole: manager
+  adminRoleSuffix: admin
+
+roles:
+  super-admin:
+    description: Full system access
+    status: active
+    permissions:
+      - "*"
+
+  admin:
+    description: System administration
+    permissions:
+      - user.read
+      - user.create
+      - user.update
+      - user.delete
+      - role.assign
+      - audit.read
+
+  manager:
+    description: Manage products and view users
+    permissions:
+      - product.read
+      - product.create
+      - product.update
+      - product.delete
+      - user.read
+
+  editor:
+    description: Edit products only
+    permissions:
+      - product.read
+      - product.create
+      - product.update
+
+  viewer:
+    description: Read-only access
+    permissions:
+      - product.read

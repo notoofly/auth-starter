@@ -1,0 +1,12 @@
+Security Alert: New Login
+
+Hi {{user.name}},
+We detected a new login to your account.
+
+Details:
+- Device: {{action.device}}
+- Location: {{action.location}}
+- IP: {{action.ip}}
+
+If this wasn't you, please secure your account immediately:
+{{action.url}}/secure

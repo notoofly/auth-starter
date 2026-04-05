@@ -1,0 +1,7 @@
+Welcome to Notoofly!
+
+Please verify your account by clicking the link below:
+{{action.url}}/verify?token={{action.token}}
+
+Thank you,
+Notoofly Team

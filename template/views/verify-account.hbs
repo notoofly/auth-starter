@@ -1,0 +1,6 @@
+<h2>Welcome to Notoofly!</h2>
+<p>Hi {{user.name}}, please click the button below to verify your email address:</p>
+<div style="text-align: center; margin: 30px 0;">
+    <a href="{{action.url}}/v1/verify?token={{action.token}}" class="btn">Verify My Account</a>
+</div>
+<p>Or copy this link: {{action.url}}/v1/auth/verify?token={{action.token}}&pre={{action.preAuthToken}}</p>

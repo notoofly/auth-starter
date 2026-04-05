@@ -1,0 +1,46 @@
+version: "1.0"
+
+session:
+  # Format durasi: ms, s, m, h, d, w, y
+  refreshTokenDuration: 14h
+  accessTokenDuration: 15m
+  preAuthTokenDuration: 5m
+
+urls:
+  # contoh: https://auth.example.com
+  authUrl: http://localhost:5000
+  # contoh: app.example.com
+  appDomain: localhost:8000
+  verifyAccountUrl: http://localhost:5000
+
+email:
+  from:
+    login-notify: no-reply@notoofly.com
+    otp: no-reply@notoofly.com
+    verify-account: no-reply@notoofly.com
+    password-reset: no-reply@notoofly.com
+  security:
+    attempts: 3
+    delayMs: 5000
+
+company:
+  name: notoofly
+  logoUrl: https://cdn.notoofly.com/logo.png
+  supportEmail: support@notoofly.com
+  foundedYear: 2024
+
+rateLimit:
+  public:
+    max: 100
+    windowSeconds: 60
+  authenticated:
+    max: 200
+    windowSeconds: 60
+  sensitive:
+    max: 5
+    windowSeconds: 60
+
+cache:
+  ttl:
+    apiSeconds: 300
+    userSeconds: 1800
